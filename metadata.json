@@ -1,0 +1,5 @@
+{
+  "name": "BudgetFlow",
+  "description": "A comprehensive financial management application featuring envelope budgeting, virtual cards, project tracking, and AI-powered insights.",
+  "requestFramePermissions": []
+}
